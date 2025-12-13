@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>SolidPrinciples_WithOCP.PaymentProcessor</StartupObject>
+    <StartupObject>ConsoleApp_Solid_Principles.LSP_principle.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="LSP-principle\1.without_LSP.cs" />
+    <Compile Include="LSP-principle\2.with_LSP.cs" />
+    <Compile Include="LSP-principle\3.with_LSP_example.cs" />
     <Compile Include="OCP-Principle\1.without_ocp.cs" />
     <Compile Include="OCP-Principle\2.with_ocp.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
