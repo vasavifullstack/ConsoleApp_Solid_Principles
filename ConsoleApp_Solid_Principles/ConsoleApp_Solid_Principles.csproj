@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ConsoleApp_Solid_Principles.LSP_principle.Program</StartupObject>
+    <StartupObject>SolidPrinciples_WithDIP.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DIP-Principle\1.without_DIP.cs" />
+    <Compile Include="DIP-Principle\2.With_DIP.cs" />
+    <Compile Include="ISP-principle\without_ISP.cs" />
+    <Compile Include="ISP-principle\With_ISP.cs" />
     <Compile Include="LSP-principle\1.without_LSP.cs" />
     <Compile Include="LSP-principle\2.with_LSP.cs" />
     <Compile Include="LSP-principle\3.with_LSP_example.cs" />
