@@ -31,6 +31,8 @@ namespace SolidPrinciples_WithoutLSP
     }
 
     class Member : Staff
+
+
     {
         public override void PerformHelpTask()
         {
